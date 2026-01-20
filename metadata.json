@@ -1,0 +1,10 @@
+{
+  "name": "WoodPlank",
+  "symbol": "WPLK",
+  "description": "WoodClicker in-game token (Devnet).",
+  "image": "https://raw.githubusercontent.com/factoriumlabs/WPLK-TEST/main/wplk.png",
+  "attributes": [
+    { "trait_type": "Game", "value": "WoodClicker" },
+    { "trait_type": "Network", "value": "Devnet" }
+  ]
+}
